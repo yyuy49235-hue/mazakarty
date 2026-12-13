@@ -1,0 +1,3 @@
+Build status: Android project source generated and reviewed for structure.
+APK not compiled in the current environment: Android SDK / build-tools / Gradle are not installed here.
+A GitHub Actions workflow is included to compile app-debug.apk using JDK 17, Android SDK and Gradle 8.7.
