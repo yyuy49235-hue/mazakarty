@@ -1,5 +1,8 @@
-Build status: source project updated and statically reviewed.
-Curriculum: 5 subjects, 25 units, 112 lessons.
-Implemented: Black & Champagne UI, editable daily goals, part-based XP, 261 achievements (250 milestones + 11 secret achievements), 3-day in-app review queue, focus-session timing, session history, animated XP, and backup/restore.
-APK: not compiled in this environment; Android SDK/Gradle build is required.
-CI workflow: .github/workflows/android.yml (push and manual dispatch).
+Build status: Full Android project source updated from the supplied latest ZIP.
+Version: 3.0.0-black-gold (versionCode 3).
+Curriculum verified: 5 subjects, 25 units, 112 lessons.
+XP: 10 per completed part + 20 lesson completion bonus.
+Completion toggle restores the pre-completion finished-parts value.
+UI sound: enabled by default; can be disabled in Settings.
+GitHub Actions workflow targets black-gold-rebuild only.
+APK: not compiled in this environment; Android SDK / Gradle build execution unavailable.

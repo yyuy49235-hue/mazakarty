@@ -2,7 +2,7 @@ name: Build Mazakarty Black Gold APK
 on:
   workflow_dispatch:
   push:
-    branches: [ main, black-gold-rebuild ]
+    branches: [ black-gold-rebuild ]
 jobs:
   build:
     runs-on: ubuntu-latest
