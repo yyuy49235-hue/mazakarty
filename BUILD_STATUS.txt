@@ -1,3 +1,5 @@
-Build status: Android project source generated and reviewed for structure.
-APK not compiled in the current environment: Android SDK / build-tools / Gradle are not installed here.
-A GitHub Actions workflow is included to compile app-debug.apk using JDK 17, Android SDK and Gradle 8.7.
+Build status: source project updated and statically reviewed.
+Curriculum: 5 subjects, 25 units, 112 lessons.
+Implemented: Black & Champagne UI, editable daily goals, part-based XP, 261 achievements (250 milestones + 11 secret achievements), 3-day in-app review queue, focus-session timing, session history, animated XP, and backup/restore.
+APK: not compiled in this environment; Android SDK/Gradle build is required.
+CI workflow: .github/workflows/android.yml (push and manual dispatch).

@@ -1,274 +1,37 @@
 [
-  {
-    "id": "arabic",
-    "name": "العربي",
-    "isEn": false,
-    "units": [
-      {
-        "title": "أولاً: القراءة والنصوص — الوحدة الأولى: قيم تحمي شبابنا",
-        "lessons": [
-          "نص استماع: آداب التعامل مع الوالدين",
-          "نص قراءة: أغلى من الذهب",
-          "نص قراءة: الصداقة",
-          "نص شعري: تحية للشباب",
-          "امتحان على الوحدة الأولى من كتاب الوزارة"
-        ]
-      },
-      {
-        "title": "أولاً: القراءة والنصوص — الوحدة الثانية: نحو وتفكير سليم",
-        "lessons": [
-          "نص استماع: ثمرة القراءة",
-          "نص قراءة: أفضل نعم",
-          "نص قراءة: خير جليس",
-          "نص شعري: تاج الفضاء",
-          "امتحان على الوحدة الثانية من كتاب الوزارة"
-        ]
-      },
-      {
-        "title": "أولاً: القراءة والنصوص — الوحدة الثالثة: أنا والمستقبل",
-        "lessons": [
-          "نص استماع: بناء المستقبل في عصر الآلة",
-          "نص قراءة: حرفتك بين يديك",
-          "نص قراءة: مستقبل مصر في الزراعة",
-          "نص شعري: اصنع بيدك مجدك",
-          "امتحان على الوحدة الثالثة من كتاب الوزارة"
-        ]
-      },
-      {
-        "title": "ثانياً: النحو",
-        "lessons": [
-          "اسم الفعل",
-          "اسم المفعول",
-          "صيغة المبالغة",
-          "اسم المكان",
-          "اسم الزمان",
-          "اسم الآلة",
-          "امتحان شامل على النحو"
-        ]
-      },
-      {
-        "title": "ثالثاً: الإملاء",
-        "lessons": [
-          "الألف اللينة في الأسماء والأفعال",
-          "الهمزة في بداية الكلمة ووسطها",
-          "الهمزة المتطرفة",
-          "امتحان شامل على الإملاء"
-        ]
-      },
-      {
-        "title": "سادساً: التعبير الكتابي",
-        "lessons": [
-          "كتابة نص إقناعي",
-          "كتابة تقرير صحفي"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "english",
-    "name": "الإنجليزي",
-    "isEn": true,
-    "units": [
-      {
-        "title": "Unit 1: Personal Identity",
-        "lessons": [
-          "Beyond My Locks",
-          "Self-discovery",
-          "Grammar: The Present Perfect Tense (Active and Passive)",
-          "The Mirror Moment",
-          "Let's Talk",
-          "This Is Me",
-          "Revision"
-        ]
-      },
-      {
-        "title": "Unit 2: Communication with Family and Friends",
-        "lessons": [
-          "Stay Connected",
-          "Communication Challenges and Solutions",
-          "Grammar: The Past Perfect Tense",
-          "The Silent Dinner",
-          "Let's Talk",
-          "Staying Close",
-          "Revision"
-        ]
-      },
-      {
-        "title": "Unit 3: Artificial Intelligence",
-        "lessons": [
-          "Artificial Intelligence",
-          "AI Technology",
-          "Grammar: The Future Simple (Active and Passive)",
-          "A Robot Teacher",
-          "Let's Talk",
-          "Smart Robots",
-          "Revision"
-        ]
-      },
-      {
-        "title": "Unit 4: Screen Time",
-        "lessons": [
-          "Screen Time",
-          "Egypt's Smart Future",
-          "Grammar: Using Modals",
-          "Balancing Screen Time",
-          "Let's Talk",
-          "Small Change",
-          "Revision"
-        ]
-      },
-      {
-        "title": "Unit 5: Design Thinking",
-        "lessons": [
-          "Think Like a Designer",
-          "Dream It, Build It",
-          "Grammar: Sequence Adverbs",
-          "Sees Through Their Eyes",
-          "Let's Talk",
-          "Try, Learn and Improve",
-          "Revision"
-        ]
-      },
-      {
-        "title": "Unit 6: Why Do We Like Stories?",
-        "lessons": [
-          "The Power of Stories",
-          "The Stories That Helped Me",
-          "Grammar: Reported Speech",
-          "Elements of a Story",
-          "Let's Talk",
-          "My Own Story",
-          "Revision"
-        ]
-      },
-      {
-        "title": "Stories",
-        "lessons": [
-          "A New Challenge",
-          "Talking Innovative and Building a Team",
-          "Facing Problems with Determination",
-          "Growing Success",
-          "The Impact of Growth",
-          "Looking Forward"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "social",
-    "name": "الدراسات",
-    "isEn": false,
-    "units": [
-      {
-        "title": "الوحدة الأولى: الملامح الطبيعية والحضارية لقارات العالم الجديد",
-        "lessons": [
-          "موقع ومظاهر سطح قارات العالم الجديد",
-          "الحضارات القديمة في الأمريكتين",
-          "الكشوف الجغرافية لقارات العالم الجديد"
-        ]
-      },
-      {
-        "title": "الوحدة الثانية: مصر في عصر محمد علي وخلفاؤه",
-        "lessons": [
-          "تولية محمد علي حكم مصر وتثبيت دعائم حكمه",
-          "محمد علي وبناء الدولة الحديثة في مصر",
-          "مصر في عصر خلفاء محمد علي"
-        ]
-      },
-      {
-        "title": "الوحدة الثالثة: النظم البيئية في قارات العالم الجديد",
-        "lessons": [
-          "نظم الغابات والحشائش في قارات العالم الجديد",
-          "النظم البيئية الصحراوية والمائية في قارات العالم الجديد",
-          "تغير المناخ وتأثيره على النظم البيئية"
-        ]
-      },
-      {
-        "title": "الوحدة الرابعة: الحركة الوطنية في مواجهة الاحتلال البريطاني",
-        "lessons": [
-          "الثورة العرابية وبداية الاحتلال البريطاني لمصر",
-          "كفاح الحركة الوطنية وبناء الوعي الوطني"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "science",
-    "name": "العلوم",
-    "isEn": false,
-    "units": [
-      {
-        "title": "الوحدة الأولى: التفاعلات الكيميائية وآثارها البيئية",
-        "lessons": [
-          "أنواع التفاعلات الكيميائية",
-          "تفاعلات الاحتراق والتلوث",
-          "التدخين ومخاطره"
-        ]
-      },
-      {
-        "title": "الوحدة الثانية: الكهرباء والمغناطيسية",
-        "lessons": [
-          "التيار الكهربي",
-          "الدوائر الكهربائية",
-          "القوة الكهربائية والمغناطيسية"
-        ]
-      },
-      {
-        "title": "الوحدة الثالثة: التنوع في الصفات في الكائنات الحية",
-        "lessons": [
-          "الوراثة وتنوع الصفات",
-          "الانتخاب الطبيعي والانتخاب الصناعي"
-        ]
-      },
-      {
-        "title": "الوحدة الرابعة: تاريخ كوكب الأرض",
-        "lessons": [
-          "السجل الحفري",
-          "الأزمنة الجيولوجية"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "math",
-    "name": "الرياضة",
-    "isEn": false,
-    "units": [
-      {
-        "title": "الوحدة الأولى: الأعداد والعمليات عليها",
-        "lessons": [
-          "قوى القوى",
-          "المعادلات الأسية"
-        ]
-      },
-      {
-        "title": "الوحدة الثانية: الجبر",
-        "lessons": [
-          "الدالة التربيعية",
-          "مجموعة الأصفار الحقيقية لدوال كسيرات الحدود",
-          "دوال كسور جبرية نسبية",
-          "المجال المشترك لدوال الكسور الجبرية النسبية",
-          "العمليات على الكسور الجبرية"
-        ]
-      },
-      {
-        "title": "الوحدة الثالثة: الهندسة",
-        "lessons": [
-          "تشابه المضلعات",
-          "تشابه المثلثات",
-          "التمدد",
-          "النسب المثلثية للزوايا الحادة",
-          "النسب المثلثية لبعض الزوايا",
-          "العلاقة بين ميلي المستقيمين المتوازيين والمتعامدين",
-          "معادلة الخط المستقيم"
-        ]
-      },
-      {
-        "title": "الوحدة الرابعة: الإحصاء",
-        "lessons": [
-          "مقاييس التشتت"
-        ]
-      }
-    ]
-  }
+  {"id":"arabic","name":"العربي","isEn":false,"units":[
+    {"title":"أولاً: القراءة والنصوص — الوحدة الأولى: قيم تحمي شبابنا","lessons":["نص استماع: آداب التعامل مع الوالدين","نص قراءة: أغلى من الذهب","نص قراءة: الصداقة","نص شعري: تحية للشباب","امتحان على الوحدة الأولى من كتاب الوزارة"]},
+    {"title":"أولاً: القراءة والنصوص — الوحدة الثانية: نحو وتفكير سليم","lessons":["نص استماع: ثمرة القراءة","نص قراءة: أفضل نعم","نص قراءة: خير جليس","نص شعري: تاج الفضاء","امتحان على الوحدة الثانية من كتاب الوزارة"]},
+    {"title":"أولاً: القراءة والنصوص — الوحدة الثالثة: أنا والمستقبل","lessons":["نص استماع: بناء المستقبل في عصر الآلة","نص قراءة: حرفتك بين يديك","نص قراءة: مستقبل مصر في الزراعة","نص شعري: اصنع بيدك مجدك","امتحان على الوحدة الثالثة من كتاب الوزارة"]},
+    {"title":"ثانياً: النحو","lessons":["اسم الفعل","اسم المفعول","صيغة المبالغة","اسم المكان","اسم الزمان","اسم الآلة","امتحان شامل على النحو"]},
+    {"title":"ثالثاً: الإملاء","lessons":["الألف اللينة في الأسماء والأفعال","الهمزة في بداية الكلمة ووسطها","الهمزة المتطرفة","امتحان شامل على الإملاء"]},
+    {"title":"سادساً: التعبير الكتابي","lessons":["كتابة نص إقناعي","كتابة تقرير صحفي"]}
+  ]},
+  {"id":"english","name":"الإنجليزي","isEn":true,"units":[
+    {"title":"Unit 1: Personal Identity","lessons":["Beyond My Locks","Self-discovery","Grammar: The Present Perfect Tense (Active and Passive)","The Mirror Moment","Let's Talk","This Is Me","Revision"]},
+    {"title":"Unit 2: Communication with Family and Friends","lessons":["Stay Connected","Communication Challenges and Solutions","Grammar: The Past Perfect Tense","The Silent Dinner","Let's Talk","Staying Close","Revision"]},
+    {"title":"Unit 3: Artificial Intelligence","lessons":["Artificial Intelligence","AI Technology","Grammar: The Future Simple (Active and Passive)","A Robot Teacher","Let's Talk","Smart Robots","Revision"]},
+    {"title":"Unit 4: Screen Time","lessons":["Screen Time","Egypt's Smart Future","Grammar: Using Modals","Balancing Screen Time","Let's Talk","Small Change","Revision"]},
+    {"title":"Unit 5: Design Thinking","lessons":["Think Like a Designer","Dream It, Build It","Grammar: Sequence Adverbs","Sees Through Their Eyes","Let's Talk","Try, Learn and Improve","Revision"]},
+    {"title":"Unit 6: Why Do We Like Stories?","lessons":["The Power of Stories","The Stories That Helped Me","Grammar: Reported Speech","Elements of a Story","Let's Talk","My Own Story","Revision"]},
+    {"title":"Stories","lessons":["A New Challenge","Talking Innovative and Building a Team","Facing Problems with Determination","Growing Success","The Impact of Growth","Looking Forward"]}
+  ]},
+  {"id":"social","name":"الدراسات","isEn":false,"units":[
+    {"title":"الوحدة الأولى: الملامح الطبيعية والحضارية لقارات العالم الجديد","lessons":["موقع ومظاهر سطح قارات العالم الجديد","الحضارات القديمة في الأمريكتين","الكشوف الجغرافية لقارات العالم الجديد"]},
+    {"title":"الوحدة الثانية: مصر في عصر محمد علي وخلفاؤه","lessons":["تولية محمد علي حكم مصر وتثبيت دعائم حكمه","محمد علي وبناء الدولة الحديثة في مصر","مصر في عصر خلفاء محمد علي"]},
+    {"title":"الوحدة الثالثة: النظم البيئية في قارات العالم الجديد","lessons":["نظم الغابات والحشائش في قارات العالم الجديد","النظم البيئية الصحراوية والمائية في قارات العالم الجديد","تغير المناخ وتأثيره على النظم البيئية"]},
+    {"title":"الوحدة الرابعة: الحركة الوطنية في مواجهة الاحتلال البريطاني","lessons":["الثورة العرابية وبداية الاحتلال البريطاني لمصر","كفاح الحركة الوطنية وبناء الوعي الوطني"]}
+  ]},
+  {"id":"science","name":"العلوم","isEn":false,"units":[
+    {"title":"الوحدة الأولى: التفاعلات الكيميائية وآثارها البيئية","lessons":["أنواع التفاعلات الكيميائية","تفاعلات الاحتراق والتلوث","التدخين ومخاطره"]},
+    {"title":"الوحدة الثانية: الكهرباء والمغناطيسية","lessons":["التيار الكهربي","الدوائر الكهربائية","القوة الكهربائية والمغناطيسية"]},
+    {"title":"الوحدة الثالثة: التنوع في الصفات في الكائنات الحية","lessons":["الوراثة وتنوع الصفات","الانتخاب الطبيعي والانتخاب الصناعي"]},
+    {"title":"الوحدة الرابعة: تاريخ كوكب الأرض","lessons":["السجل الحفري","الأزمنة الجيولوجية"]}
+  ]},
+  {"id":"math","name":"الرياضة","isEn":false,"units":[
+    {"title":"الوحدة الأولى: الأعداد والعمليات عليها","lessons":["قوى القوى","المعادلات الأسية"]},
+    {"title":"الوحدة الثانية: الجبر","lessons":["الدالة التربيعية","مجموعة الأصفار الحقيقية لدوال كسيرات الحدود","دوال كسور جبرية نسبية","المجال المشترك لدوال الكسور الجبرية النسبية","العمليات على الكسور الجبرية"]},
+    {"title":"الوحدة الثالثة: الهندسة","lessons":["تشابه المضلعات","تشابه المثلثات","التمدد","النسب المثلثية للزوايا الحادة","النسب المثلثية لبعض الزوايا","العلاقة بين ميلي المستقيمين المتوازيين والمتعامدين","معادلة الخط المستقيم"]},
+    {"title":"الوحدة الرابعة: الإحصاء","lessons":["مقاييس التشتت"]}
+  ]}
 ]
